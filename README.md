@@ -7,9 +7,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/bairon-josue-fallas"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&labelColor=000000&color=000000&logoColor=FFFFFF" alt="LinkedIn" /></a>
-  <a href="mailto:fallasbaltodanob@gmail.com"><img src="https://img.shields.io/badge/Correo-000000?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Correo" /></a>
-  <a href="https://bairon-fallas.vercel.app"><img src="https://img.shields.io/badge/Portafolio-FFFFFF?style=for-the-badge&logo=vercel&logoColor=000000" alt="Portafolio" /></a>
+  <a href="https://www.linkedin.com/in/bairon-josue-fallas"><img src="./assets/btn-linkedin.svg" height="46" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:fallasbaltodanob@gmail.com"><img src="./assets/btn-correo.svg" height="46" alt="Correo" /></a>
+  &nbsp;
+  <a href="https://bairon-fallas.vercel.app"><img src="./assets/btn-portafolio.svg" height="46" alt="Portafolio" /></a>
 </p>
 
 <br/>
@@ -19,13 +21,5 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,astro,nextjs,tailwind,html,css&perline=8&theme=dark" />
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,dotnet,cs,python&perline=8&theme=dark" />
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,docker,postman,azure&perline=8&theme=dark" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:404040,100:0D1117&height=3&section=footer" width="85%" />
+  <img src="./assets/stack.svg" width="85%" alt="Frontend: React, TypeScript, JavaScript, Astro, Next.js, Tailwind, HTML, CSS. Backend: NestJS, Node.js, Express, .NET, C#, Python. Datos y herramientas: MySQL, PostgreSQL, MongoDB, Git, GitHub, Docker, Postman, Azure." />
 </p>
