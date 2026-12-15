@@ -1,1 +1,11 @@
-<p><img src="./assets/perfil-1-inicio.png" width="100%" align="top" alt="Bairon Fallas, Desarrollador Full Stack. Construyo aplicaciones web completas, desde la base de datos hasta la interfaz."><a href="https://www.linkedin.com/in/bairon-josue-fallas"><img src="./assets/perfil-2-linkedin.png" width="21.6312%" align="top" alt="LinkedIn"></a><a href="mailto:fallasbaltodanob@gmail.com"><img src="./assets/perfil-2-correo.png" width="15.6028%" align="top" alt="Correo"></a><a href="https://bairon-fallas.vercel.app"><img src="./assets/perfil-2-portafolio.png" width="19.0307%" align="top" alt="Portafolio"></a><img src="./assets/perfil-2-fondo.png" width="43.7352%" align="top" alt=""><img src="./assets/perfil-3-tecnologias.png" width="100%" align="top" alt="Tecnologías. Frontend: React, TypeScript, JavaScript, Astro, Next.js, Tailwind, HTML, CSS. Backend: NestJS, Node.js, Express, .NET, C#, Python. Datos y herramientas: MySQL, PostgreSQL, MongoDB, Git, GitHub, Docker, Postman, Azure"></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/intro-oscuro.svg"><img src="./assets/intro-claro.svg" width="100%" alt="Bairon Fallas, Desarrollador Full Stack. Construyo aplicaciones web completas, desde la base de datos hasta la interfaz."></picture>
+
+<p>
+  <a href="https://www.linkedin.com/in/bairon-josue-fallas"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/enlace-linkedin-oscuro.svg"><img src="./assets/enlace-linkedin-claro.svg" height="38" alt="LinkedIn"></picture></a>
+  &nbsp;
+  <a href="mailto:fallasbaltodanob@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/enlace-correo-oscuro.svg"><img src="./assets/enlace-correo-claro.svg" height="38" alt="Correo"></picture></a>
+  &nbsp;
+  <a href="https://bairon-fallas.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/enlace-portafolio-oscuro.svg"><img src="./assets/enlace-portafolio-claro.svg" height="38" alt="Portafolio"></picture></a>
+</p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tecno-oscuro.svg"><img src="./assets/tecno-claro.svg" width="100%" alt="Tecnologías. Frontend: React, TypeScript, JavaScript, Astro, Next.js, Tailwind, HTML, CSS. Backend: NestJS, Node.js, Express, .NET, C#, Python. Datos y herramientas: MySQL, PostgreSQL, MongoDB, Git, GitHub, Docker, Postman, Azure"></picture>
