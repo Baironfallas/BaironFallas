@@ -1,25 +1,20 @@
-<p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Bairon Fallas - Desarrollador Full Stack" />
-</p>
+# Bairon Fallas
 
-<p align="center">
-  <img src="./assets/tagline.svg" width="85%" alt="Construyo aplicaciones web completas, desde la base de datos hasta la interfaz." />
-</p>
+**Desarrollador Full Stack**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/bairon-josue-fallas"><img src="./assets/btn-linkedin.svg" height="46" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="mailto:fallasbaltodanob@gmail.com"><img src="./assets/btn-correo.svg" height="46" alt="Correo" /></a>
-  &nbsp;
-  <a href="https://bairon-fallas.vercel.app"><img src="./assets/btn-portafolio.svg" height="46" alt="Portafolio" /></a>
-</p>
+Construyo aplicaciones web completas, desde la base de datos hasta la interfaz.
 
-<br/>
+[LinkedIn](https://www.linkedin.com/in/bairon-josue-fallas) &nbsp;·&nbsp; [Correo](mailto:fallasbaltodanob@gmail.com) &nbsp;·&nbsp; [Portafolio](https://bairon-fallas.vercel.app)
 
-<p align="center">
-  <img src="./assets/tecnologias.svg" width="85%" alt="Tecnologías" />
-</p>
+<br>
 
-<p align="center">
-  <img src="./assets/stack.svg" width="85%" alt="Frontend: React, TypeScript, JavaScript, Astro, Next.js, Tailwind, HTML, CSS. Backend: NestJS, Node.js, Express, .NET, C#, Python. Datos y herramientas: MySQL, PostgreSQL, MongoDB, Git, GitHub, Docker, Postman, Azure." />
-</p>
+### Tecnologías
+
+**Frontend**<br>
+React · TypeScript · JavaScript · Astro · Next.js · Tailwind · HTML · CSS
+
+**Backend**<br>
+NestJS · Node.js · Express · .NET · C# · Python
+
+**Datos y herramientas**<br>
+MySQL · PostgreSQL · MongoDB · Git · GitHub · Docker · Postman · Azure
